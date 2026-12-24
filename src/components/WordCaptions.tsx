@@ -59,14 +59,14 @@ export const WordCaptions: React.FC = () => {
     <div
       style={{
         position: 'absolute',
-        left: 32,
-        right: 32,
-        bottom: 160,
+        left: 28,
+        right: 28,
+        bottom: 80,
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'center',
         alignItems: 'center',
-        gap: '10px 15px',
+        gap: '8px 14px',
         pointerEvents: 'none',
         zIndex: 30,
       }}
@@ -82,8 +82,8 @@ export const WordCaptions: React.FC = () => {
             })
           : 0;
 
-        const scale = isActive ? 1 + pop * 0.2 : 1;
-        const translateY = isActive ? -pop * 7 : 0;
+        const scale = isActive ? 1 + pop * 0.18 : 1;
+        const translateY = isActive ? -pop * 6 : 0;
 
         return (
           <span
@@ -92,7 +92,7 @@ export const WordCaptions: React.FC = () => {
               display: 'inline-block',
               fontFamily: '"Liberation Sans", "DejaVu Sans", Arial, sans-serif',
               fontWeight: 900,
-              fontSize: 54,
+              fontSize: 46,
               lineHeight: 1.06,
               letterSpacing: -0.5,
               textTransform: 'uppercase',

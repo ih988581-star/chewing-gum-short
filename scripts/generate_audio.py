@@ -33,15 +33,19 @@ SCENES = [
         "endFrame": 58,
         "hindi": "अरे भाई! गम निगल ली तो क्या होगा?",
         "words": ["Arre", "bhai!", "Gum", "nigal", "li", "to", "kya", "hoga?"],
-        "rate": "+18%",
+        "rate": "+28%",
+        "pitch": "+12Hz",
+        "volume": "+15%",
     },
     {
         "id": "mouth",
         "startFrame": 58,
         "endFrame": 139,
-        "hindi": "रुक जाओ, अभी सीधा अंदर चलते हैं!",
+        "hindi": "रुक जाओ! अभी सीधा अंदर चलते हैं!",
         "words": ["Ruk", "jao,", "abhi", "seedha", "andar", "chalte", "hain!"],
-        "rate": "+12%",
+        "rate": "+24%",
+        "pitch": "+14Hz",
+        "volume": "+10%",
     },
     {
         "id": "throat",
@@ -49,7 +53,9 @@ SCENES = [
         "endFrame": 235,
         "hindi": "ये गम गले की फिसलन भरी नली से नीचे गिरती है,",
         "words": ["Ye", "gum", "gale", "ki", "phislan", "bhari", "nali", "se", "neeche", "girti", "hai,"],
-        "rate": "+16%",
+        "rate": "+25%",
+        "pitch": "+8Hz",
+        "volume": "+8%",
     },
     {
         "id": "stomach",
@@ -57,39 +63,49 @@ SCENES = [
         "endFrame": 355,
         "hindi": "और सीधी तुम्हारे पेट में छपाक से कूद जाती है!",
         "words": ["aur", "seedhi", "tumhare", "pet", "mein", "chhapaak", "se", "kood", "jaati", "hai!"],
-        "rate": "+12%",
+        "rate": "+24%",
+        "pitch": "+18Hz",
+        "volume": "+15%",
     },
     {
         "id": "acid",
         "startFrame": 355,
         "endFrame": 492,
-        "hindi": "पेट का तेज़ाब इसे तोड़ने की कोशिश करता है, पर रबड़ जैसी ये गम हज़म ही नहीं होती!",
+        "hindi": "पेट का तेज़ाब इसे तोड़ने की कोशिश करता है... पर रबड़ जैसी ये गम हज़म ही नहीं होती!",
         "words": ["Pet", "ka", "tezaab", "ise", "todne", "ki", "koshish", "karta", "hai,", "par", "rabad", "jaisi", "ye", "gum", "hazam", "hi", "nahi", "hoti!"],
-        "rate": "+20%",
+        "rate": "+26%",
+        "pitch": "+10Hz",
+        "volume": "+12%",
     },
     {
         "id": "myth",
         "startFrame": 492,
         "endFrame": 588,
-        "hindi": "तो क्या ये सच में सात साल तक पेट में चिपकी रहेगी?",
+        "hindi": "तो क्या ये सच में सात साल तक पेट में चिपकी रहेगी?!",
         "words": ["To", "kya", "ye", "sach", "mein", "7", "SAAL", "tak", "pet", "mein", "chipki", "rahegi?"],
-        "rate": "+14%",
+        "rate": "+20%",
+        "pitch": "+24Hz",
+        "volume": "+22%",
     },
     {
         "id": "reveal",
-        "startFrame": 588,
+        "startFrame": 598,
         "endFrame": 739,
         "hindi": "बिल्कुल नहीं दोस्त! तुम्हारा पेट इसे धकेल कर दो तीन दिन में बाहर निकाल देता है!",
         "words": ["Bilkul", "nahi", "dost!", "Tumhara", "pet", "ise", "dhakel", "kar", "2-3", "DIN", "mein", "baahar", "nikaal", "deta", "hai!"],
-        "rate": "+16%",
+        "rate": "+28%",
+        "pitch": "+18Hz",
+        "volume": "+20%",
     },
     {
         "id": "loop",
         "startFrame": 739,
         "endFrame": 840,
-        "hindi": "पर ज़्यादा मत निगलना, वरना फिर सोचते रह जाओगे...",
+        "hindi": "पर ज़्यादा मत निगलना... वरना फिर सोचते रह जाओगे!",
         "words": ["Par", "zyaada", "mat", "nigalna,", "warna", "phir", "sochte", "reh", "jaaoge..."],
-        "rate": "+12%",
+        "rate": "+22%",
+        "pitch": "+12Hz",
+        "volume": "+12%",
     },
 ]
 
@@ -276,6 +292,28 @@ def generate_sfx() -> None:
         ding.append(val * env * 0.65)
     save_wav(AUDIO_DIR / "sfx_ding.wav", ding)
 
+    # 9. Bubbles (continuous lively boiling stomach acid bubbling for 3.2s!)
+    dur = 3.2
+    n = int(dur * SAMPLE_RATE)
+    bubbles = [0.0] * n
+    for _ in range(34):
+        start_s = rng.uniform(0.0, dur - 0.14)
+        b_dur = rng.uniform(0.06, 0.13)
+        f0 = rng.uniform(240.0, 560.0)
+        f1 = f0 * rng.uniform(1.6, 2.4)
+        i0 = int(start_s * SAMPLE_RATE)
+        blen = min(int(b_dur * SAMPLE_RATE), n - i0)
+        phase = 0.0
+        amp = rng.uniform(0.28, 0.52)
+        for i in range(blen):
+            t = i / SAMPLE_RATE
+            p = t / b_dur
+            freq = f0 + (f1 - f0) * p
+            phase += 2.0 * math.pi * freq / SAMPLE_RATE
+            env = math.sin(math.pi * p) ** 1.3
+            bubbles[i0 + i] += math.sin(phase) * env * amp
+    save_wav(AUDIO_DIR / "sfx_bubbles.wav", bubbles)
+
 
 def build_evenly_spaced_captions() -> list[dict]:
     captions: list[dict] = []
@@ -312,7 +350,8 @@ async def generate_tts_edge() -> list[dict]:
             text=seg["hindi"],
             voice=VOICE,
             rate=seg["rate"],
-            pitch="+4Hz",
+            pitch=seg["pitch"],
+            volume=seg["volume"],
             boundary="WordBoundary",
         )
         boundaries: list[tuple[float, float]] = []

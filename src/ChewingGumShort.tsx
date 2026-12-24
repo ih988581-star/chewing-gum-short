@@ -16,7 +16,7 @@ export const ChewingGumShort: React.FC = () => {
         height={height}
         shadows={false}
         dpr={1}
-        camera={{ fov: 46, near: 0.1, far: 90, position: [0, 0.05, 6.4] }}
+        camera={{ fov: 46, near: 0.1, far: 90, position: [0, -0.2, 12.4] }}
         gl={{ antialias: false, powerPreference: 'high-performance' }}
       >
         <SceneDirector />

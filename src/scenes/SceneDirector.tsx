@@ -34,8 +34,8 @@ const BG_COLORS: Record<string, string> = {
   hook: '#1d1145',
   mouth: '#2a0924',
   throat: '#4d0b2c',
-  stomach: '#280a33',
-  acid: '#1f0b33',
+  stomach: '#260a38',
+  acid: '#1f0b38',
   myth: '#38091a',
   reveal: '#08362a',
   loop: '#1d1145',
@@ -51,75 +51,77 @@ export const SceneDirector: React.FC = () => {
   );
   const t = frame / FPS;
 
-  // Punch-zoom beat every 1 second (24 frames)
+  // Subtle punch-zoom beat every 1 second so scene feels alive without getting too close!
   const beatPhase = (frame % FPS) / FPS;
-  const punchZoom = Math.exp(-beatPhase * 9.0) * 0.55;
+  const punchZoom = Math.exp(-beatPhase * 9.0) * 0.45;
 
   useEffect(() => {
     scene.background = new THREE.Color(BG_COLORS[active.id]);
 
-    let camX = Math.sin(t * 2.4) * 0.55;
-    let camY = Math.cos(t * 1.9) * 0.32;
-    let camZ = 6.2 - punchZoom;
+    let camX = Math.sin(t * 1.8) * 0.65;
+    let camY = -0.15 + Math.cos(t * 1.5) * 0.35;
+    let camZ = 11.4 - punchZoom;
     let lookX = 0;
-    let lookY = -0.1;
+    let lookY = -0.2;
     let lookZ = 0;
-    let roll = Math.sin(t * 1.6) * 0.045;
+    let roll = Math.sin(t * 1.4) * 0.035;
 
     if (active.id === 'hook') {
-      camZ = interpolate(localProgress, [0, 1], [6.4, 4.9]) - punchZoom * 0.8;
-      camX = Math.sin(t * 5.2) * 0.42;
-      camY = 0.05 + Math.cos(t * 4.1) * 0.18;
-      lookY = -0.15;
+      // Full boy visible head-to-toe with room for top banner & bottom captions!
+      camZ = interpolate(localProgress, [0, 1], [12.4, 10.9]) - punchZoom * 0.5;
+      camX = Math.sin(t * 3.0) * 0.45;
+      camY = -0.2 + Math.cos(t * 2.5) * 0.18;
+      lookY = -0.35;
     } else if (active.id === 'mouth') {
-      camZ = interpolate(localProgress, [0, 1], [4.8, 0.75]);
-      camX = Math.sin(t * 4.5) * 0.18;
-      camY = interpolate(localProgress, [0, 1], [-0.15, -1.0]);
-      lookY = interpolate(localProgress, [0, 1], [-0.25, -1.25]);
-      roll = Math.sin(t * 4.8) * 0.12;
+      // Smooth push toward boy & pink gum — face stays WELL under half the screen!
+      camZ = interpolate(localProgress, [0, 1], [10.8, 7.6]);
+      camX = Math.sin(t * 3.2) * 0.35;
+      camY = interpolate(localProgress, [0, 1], [-0.15, 0.35]);
+      lookY = interpolate(localProgress, [0, 1], [-0.15, 0.5]);
+      roll = Math.sin(t * 3.2) * 0.05;
     } else if (active.id === 'throat') {
-      camZ = 3.8 + Math.sin(t * 3.8) * 0.65 - punchZoom;
-      camX = Math.sin(t * 4.2) * 0.75;
-      camY = Math.cos(t * 3.7) * 0.55;
-      lookZ = -4;
-      roll = t * 0.75;
+      // Wide clear throat tunnel with gum centered
+      camZ = 8.8 + Math.sin(t * 3.2) * 0.55 - punchZoom * 0.5;
+      camX = Math.sin(t * 3.5) * 0.85;
+      camY = Math.cos(t * 3.0) * 0.6;
+      lookZ = -2;
+      roll = Math.sin(t * 1.8) * 0.16;
     } else if (active.id === 'stomach') {
-      const angle = t * 1.35;
-      const dist = 5.4 - localProgress * 0.9 - punchZoom * 0.8;
-      camX = Math.sin(angle) * dist;
-      camZ = Math.cos(angle) * dist;
-      camY = 1.2 + Math.sin(t * 3.2) * 0.85;
-      lookY = -0.25;
-      roll = Math.sin(t * 2.5) * 0.08;
+      // Clear front cutaway view of full J-shaped stomach + gum in center!
+      camX = Math.sin(t * 1.6) * 1.45;
+      camY = 0.55 + Math.cos(t * 1.4) * 0.55;
+      camZ = interpolate(localProgress, [0, 1], [11.6, 10.2]) - punchZoom * 0.4;
+      lookY = 0.05;
+      roll = Math.sin(t * 1.6) * 0.03;
     } else if (active.id === 'acid') {
-      const angle = t * 1.9;
-      const dist = 4.6 + Math.sin(t * 5.0) * 0.55 - punchZoom * 0.7;
-      const shake = Math.sin(t * 42) * 0.09;
-      camX = Math.sin(angle) * dist + shake;
-      camZ = Math.cos(angle) * dist;
-      camY = 0.55 + Math.cos(t * 4.2) * 0.75 + shake;
-      lookY = 0.0;
-      roll = Math.sin(t * 4.5) * 0.1;
+      // Wide acid fight view — stomach walls + orbiting acid + centered pink gum!
+      const shake = Math.sin(t * 32) * 0.08;
+      camX = Math.sin(t * 2.1) * 1.7 + shake;
+      camY = 0.4 + Math.cos(t * 1.8) * 0.65 + shake;
+      camZ = 10.6 - punchZoom * 0.5;
+      lookY = 0.1;
+      roll = Math.sin(t * 2.6) * 0.045;
     } else if (active.id === 'myth') {
-      const angle = t * 2.2;
-      const dist = interpolate(localProgress, [0, 1], [6.6, 4.7]) - punchZoom * 0.6;
-      camX = Math.sin(angle) * dist * 0.75;
-      camZ = Math.cos(angle * 0.6) * dist;
-      camY = Math.cos(t * 3.4) * 0.85;
-      roll = Math.sin(t * 3.1) * 0.09;
+      // Full 7 SAAL warning clock rings + gum in center
+      camZ = interpolate(localProgress, [0, 1], [11.6, 9.8]) - punchZoom * 0.5;
+      camX = Math.sin(t * 2.0) * 1.2;
+      camY = Math.cos(t * 1.9) * 0.65;
+      roll = Math.sin(t * 2.4) * 0.05;
     } else if (active.id === 'reveal') {
-      const burstShake = localProgress < 0.12 ? Math.sin(frame * 2.4) * 0.25 : 0;
-      camX = Math.sin(t * 3.5) * 0.7 + burstShake;
-      camY = Math.cos(t * 2.8) * 0.5 + burstShake;
-      camZ = interpolate(localProgress, [0, 1], [5.8, 3.6]) - punchZoom * 0.6;
-      lookZ = -4;
-      roll = Math.sin(t * 2.2) * 0.07;
+      // Wide exit tunnel + confetti burst + gum zooming toward light
+      const burstShake = localProgress < 0.12 ? Math.sin(frame * 2.2) * 0.2 : 0;
+      camX = Math.sin(t * 2.8) * 0.9 + burstShake;
+      camY = Math.cos(t * 2.4) * 0.55 + burstShake;
+      camZ = interpolate(localProgress, [0, 1], [11.0, 9.2]) - punchZoom * 0.5;
+      lookZ = -2;
+      roll = Math.sin(t * 2.0) * 0.045;
     } else if (active.id === 'loop') {
-      camZ = interpolate(localProgress, [0, 1], [4.6, 6.4]);
-      camX = interpolate(localProgress, [0, 1], [0.65, 0]);
-      camY = interpolate(localProgress, [0, 1], [0.35, 0.05]);
-      lookY = -0.15;
-      roll = interpolate(localProgress, [0, 1], [0.08, 0]);
+      // Seamlessly pull back to exact Frame 0 full-boy pose!
+      camZ = interpolate(localProgress, [0, 1], [10.0, 12.4]);
+      camX = interpolate(localProgress, [0, 1], [0.7, 0]);
+      camY = interpolate(localProgress, [0, 1], [0.25, -0.2]);
+      lookY = -0.35;
+      roll = interpolate(localProgress, [0, 1], [0.05, 0]);
     }
 
     camera.position.set(camX, camY, camZ);
@@ -129,7 +131,7 @@ export const SceneDirector: React.FC = () => {
 
   const rimColor =
     active.id === 'acid' || active.id === 'stomach'
-      ? '#9eff00'
+      ? '#ff66a3'
       : active.id === 'myth'
         ? '#ff2a4d'
         : active.id === 'reveal'
@@ -138,10 +140,9 @@ export const SceneDirector: React.FC = () => {
 
   return (
     <>
-      {/* Lightweight 3-light setup (no shadows) for fast cloud CPU rendering */}
       <ambientLight intensity={0.95} />
-      <directionalLight position={[4, 7, 6]} intensity={1.7} color="#fff7e6" />
-      <pointLight position={[-4, 2, 3]} intensity={1.9} color={rimColor} distance={20} />
+      <directionalLight position={[4, 7, 8]} intensity={1.7} color="#fff7e6" />
+      <pointLight position={[-5, 2, 5]} intensity={1.9} color={rimColor} distance={26} />
 
       {(active.id === 'hook' || active.id === 'mouth' || active.id === 'loop') && (
         <BoyCharacter

@@ -397,91 +397,91 @@
   },
   {
     "word": "Bilkul",
-    "startFrame": 590,
-    "endFrame": 603,
-    "sceneId": "reveal"
-  },
-  {
-    "word": "nahi",
-    "startFrame": 603,
+    "startFrame": 600,
     "endFrame": 612,
     "sceneId": "reveal"
   },
   {
-    "word": "dost!",
+    "word": "nahi",
     "startFrame": 612,
-    "endFrame": 622,
+    "endFrame": 620,
+    "sceneId": "reveal"
+  },
+  {
+    "word": "dost!",
+    "startFrame": 620,
+    "endFrame": 630,
     "sceneId": "reveal"
   },
   {
     "word": "Tumhara",
-    "startFrame": 622,
-    "endFrame": 638,
-    "sceneId": "reveal"
-  },
-  {
-    "word": "pet",
-    "startFrame": 638,
+    "startFrame": 630,
     "endFrame": 644,
     "sceneId": "reveal"
   },
   {
-    "word": "ise",
+    "word": "pet",
     "startFrame": 644,
-    "endFrame": 651,
+    "endFrame": 650,
+    "sceneId": "reveal"
+  },
+  {
+    "word": "ise",
+    "startFrame": 650,
+    "endFrame": 656,
     "sceneId": "reveal"
   },
   {
     "word": "dhakel",
-    "startFrame": 651,
-    "endFrame": 664,
+    "startFrame": 656,
+    "endFrame": 669,
     "sceneId": "reveal"
   },
   {
     "word": "kar",
-    "startFrame": 664,
-    "endFrame": 670,
+    "startFrame": 669,
+    "endFrame": 675,
     "sceneId": "reveal"
   },
   {
     "word": "2-3",
-    "startFrame": 670,
-    "endFrame": 677,
+    "startFrame": 675,
+    "endFrame": 681,
     "sceneId": "reveal"
   },
   {
     "word": "DIN",
-    "startFrame": 677,
-    "endFrame": 683,
+    "startFrame": 681,
+    "endFrame": 687,
     "sceneId": "reveal"
   },
   {
     "word": "mein",
-    "startFrame": 683,
-    "endFrame": 692,
+    "startFrame": 687,
+    "endFrame": 695,
     "sceneId": "reveal"
   },
   {
     "word": "baahar",
-    "startFrame": 692,
-    "endFrame": 705,
+    "startFrame": 695,
+    "endFrame": 707,
     "sceneId": "reveal"
   },
   {
     "word": "nikaal",
-    "startFrame": 705,
-    "endFrame": 718,
+    "startFrame": 707,
+    "endFrame": 719,
     "sceneId": "reveal"
   },
   {
     "word": "deta",
-    "startFrame": 718,
-    "endFrame": 726,
+    "startFrame": 719,
+    "endFrame": 727,
     "sceneId": "reveal"
   },
   {
     "word": "hai!",
-    "startFrame": 726,
+    "startFrame": 727,
     "endFrame": 735,
     "sceneId": "reveal"
   },
