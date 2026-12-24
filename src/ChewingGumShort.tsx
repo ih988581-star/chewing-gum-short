@@ -15,8 +15,9 @@ export const ChewingGumShort: React.FC = () => {
         width={width}
         height={height}
         shadows={false}
-        camera={{ fov: 46, near: 0.1, far: 120, position: [0, 0.05, 6.4] }}
-        gl={{ antialias: true, powerPreference: 'high-performance' }}
+        dpr={1}
+        camera={{ fov: 46, near: 0.1, far: 90, position: [0, 0.05, 6.4] }}
+        gl={{ antialias: false, powerPreference: 'high-performance' }}
       >
         <SceneDirector />
       </ThreeCanvas>

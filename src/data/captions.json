@@ -2,541 +2,541 @@
   {
     "word": "Arre",
     "startFrame": 2,
-    "endFrame": 11,
+    "endFrame": 9,
     "sceneId": "hook"
   },
   {
     "word": "bhai!",
-    "startFrame": 11,
-    "endFrame": 22,
+    "startFrame": 9,
+    "endFrame": 18,
     "sceneId": "hook"
   },
   {
     "word": "Gum",
-    "startFrame": 22,
-    "endFrame": 29,
+    "startFrame": 18,
+    "endFrame": 23,
     "sceneId": "hook"
   },
   {
     "word": "nigal",
-    "startFrame": 29,
-    "endFrame": 40,
+    "startFrame": 23,
+    "endFrame": 32,
     "sceneId": "hook"
   },
   {
     "word": "li",
+    "startFrame": 32,
+    "endFrame": 36,
+    "sceneId": "hook"
+  },
+  {
+    "word": "to",
+    "startFrame": 36,
+    "endFrame": 40,
+    "sceneId": "hook"
+  },
+  {
+    "word": "kya",
     "startFrame": 40,
     "endFrame": 45,
     "sceneId": "hook"
   },
   {
-    "word": "to",
-    "startFrame": 45,
-    "endFrame": 50,
-    "sceneId": "hook"
-  },
-  {
-    "word": "kya",
-    "startFrame": 50,
-    "endFrame": 57,
-    "sceneId": "hook"
-  },
-  {
     "word": "hoga?",
-    "startFrame": 57,
-    "endFrame": 68,
+    "startFrame": 45,
+    "endFrame": 54,
     "sceneId": "hook"
   },
   {
     "word": "Ruk",
-    "startFrame": 74,
-    "endFrame": 83,
+    "startFrame": 60,
+    "endFrame": 67,
     "sceneId": "mouth"
   },
   {
     "word": "jao,",
-    "startFrame": 83,
-    "endFrame": 94,
+    "startFrame": 67,
+    "endFrame": 76,
     "sceneId": "mouth"
   },
   {
     "word": "abhi",
-    "startFrame": 94,
-    "endFrame": 106,
+    "startFrame": 76,
+    "endFrame": 85,
     "sceneId": "mouth"
   },
   {
     "word": "seedha",
-    "startFrame": 106,
-    "endFrame": 123,
+    "startFrame": 85,
+    "endFrame": 99,
     "sceneId": "mouth"
   },
   {
     "word": "andar",
-    "startFrame": 123,
-    "endFrame": 138,
+    "startFrame": 99,
+    "endFrame": 110,
     "sceneId": "mouth"
   },
   {
     "word": "chalte",
-    "startFrame": 138,
-    "endFrame": 155,
+    "startFrame": 110,
+    "endFrame": 124,
     "sceneId": "mouth"
   },
   {
     "word": "hain!",
-    "startFrame": 155,
-    "endFrame": 170,
+    "startFrame": 124,
+    "endFrame": 135,
     "sceneId": "mouth"
   },
   {
     "word": "Ye",
-    "startFrame": 176,
-    "endFrame": 182,
+    "startFrame": 141,
+    "endFrame": 146,
     "sceneId": "throat"
   },
   {
     "word": "gum",
-    "startFrame": 182,
-    "endFrame": 190,
+    "startFrame": 146,
+    "endFrame": 152,
     "sceneId": "throat"
   },
   {
     "word": "gale",
-    "startFrame": 190,
-    "endFrame": 200,
+    "startFrame": 152,
+    "endFrame": 160,
     "sceneId": "throat"
   },
   {
     "word": "ki",
-    "startFrame": 200,
-    "endFrame": 206,
+    "startFrame": 160,
+    "endFrame": 164,
     "sceneId": "throat"
   },
   {
     "word": "phislan",
-    "startFrame": 206,
-    "endFrame": 223,
+    "startFrame": 164,
+    "endFrame": 178,
     "sceneId": "throat"
   },
   {
     "word": "bhari",
-    "startFrame": 223,
-    "endFrame": 236,
+    "startFrame": 178,
+    "endFrame": 188,
     "sceneId": "throat"
   },
   {
     "word": "nali",
-    "startFrame": 236,
-    "endFrame": 246,
+    "startFrame": 188,
+    "endFrame": 196,
     "sceneId": "throat"
   },
   {
     "word": "se",
-    "startFrame": 246,
-    "endFrame": 252,
+    "startFrame": 196,
+    "endFrame": 201,
     "sceneId": "throat"
   },
   {
     "word": "neeche",
-    "startFrame": 252,
-    "endFrame": 267,
+    "startFrame": 201,
+    "endFrame": 213,
     "sceneId": "throat"
   },
   {
     "word": "girti",
-    "startFrame": 267,
-    "endFrame": 280,
+    "startFrame": 213,
+    "endFrame": 223,
     "sceneId": "throat"
   },
   {
     "word": "hai,",
-    "startFrame": 280,
-    "endFrame": 290,
+    "startFrame": 223,
+    "endFrame": 231,
     "sceneId": "throat"
   },
   {
     "word": "aur",
-    "startFrame": 296,
-    "endFrame": 305,
+    "startFrame": 237,
+    "endFrame": 244,
     "sceneId": "stomach"
   },
   {
     "word": "seedhi",
-    "startFrame": 305,
-    "endFrame": 324,
+    "startFrame": 244,
+    "endFrame": 259,
     "sceneId": "stomach"
   },
   {
     "word": "tumhare",
-    "startFrame": 324,
-    "endFrame": 346,
+    "startFrame": 259,
+    "endFrame": 276,
     "sceneId": "stomach"
   },
   {
     "word": "pet",
-    "startFrame": 346,
-    "endFrame": 355,
+    "startFrame": 276,
+    "endFrame": 284,
     "sceneId": "stomach"
   },
   {
     "word": "mein",
-    "startFrame": 355,
-    "endFrame": 367,
+    "startFrame": 284,
+    "endFrame": 294,
     "sceneId": "stomach"
   },
   {
     "word": "chhapaak",
-    "startFrame": 367,
-    "endFrame": 392,
+    "startFrame": 294,
+    "endFrame": 313,
     "sceneId": "stomach"
   },
   {
     "word": "se",
-    "startFrame": 392,
-    "endFrame": 400,
+    "startFrame": 313,
+    "endFrame": 319,
     "sceneId": "stomach"
   },
   {
     "word": "kood",
-    "startFrame": 400,
-    "endFrame": 412,
+    "startFrame": 319,
+    "endFrame": 329,
     "sceneId": "stomach"
   },
   {
     "word": "jaati",
-    "startFrame": 412,
-    "endFrame": 428,
+    "startFrame": 329,
+    "endFrame": 341,
     "sceneId": "stomach"
   },
   {
     "word": "hai!",
-    "startFrame": 428,
-    "endFrame": 440,
+    "startFrame": 341,
+    "endFrame": 351,
     "sceneId": "stomach"
   },
   {
     "word": "Pet",
-    "startFrame": 446,
-    "endFrame": 453,
+    "startFrame": 357,
+    "endFrame": 362,
     "sceneId": "acid"
   },
   {
     "word": "ka",
+    "startFrame": 362,
+    "endFrame": 367,
+    "sceneId": "acid"
+  },
+  {
+    "word": "tezaab",
+    "startFrame": 367,
+    "endFrame": 378,
+    "sceneId": "acid"
+  },
+  {
+    "word": "ise",
+    "startFrame": 378,
+    "endFrame": 383,
+    "sceneId": "acid"
+  },
+  {
+    "word": "todne",
+    "startFrame": 383,
+    "endFrame": 392,
+    "sceneId": "acid"
+  },
+  {
+    "word": "ki",
+    "startFrame": 392,
+    "endFrame": 396,
+    "sceneId": "acid"
+  },
+  {
+    "word": "koshish",
+    "startFrame": 396,
+    "endFrame": 409,
+    "sceneId": "acid"
+  },
+  {
+    "word": "karta",
+    "startFrame": 409,
+    "endFrame": 418,
+    "sceneId": "acid"
+  },
+  {
+    "word": "hai,",
+    "startFrame": 418,
+    "endFrame": 425,
+    "sceneId": "acid"
+  },
+  {
+    "word": "par",
+    "startFrame": 425,
+    "endFrame": 431,
+    "sceneId": "acid"
+  },
+  {
+    "word": "rabad",
+    "startFrame": 431,
+    "endFrame": 440,
+    "sceneId": "acid"
+  },
+  {
+    "word": "jaisi",
+    "startFrame": 440,
+    "endFrame": 449,
+    "sceneId": "acid"
+  },
+  {
+    "word": "ye",
+    "startFrame": 449,
+    "endFrame": 453,
+    "sceneId": "acid"
+  },
+  {
+    "word": "gum",
     "startFrame": 453,
     "endFrame": 458,
     "sceneId": "acid"
   },
   {
-    "word": "tezaab",
+    "word": "hazam",
     "startFrame": 458,
+    "endFrame": 467,
+    "sceneId": "acid"
+  },
+  {
+    "word": "hi",
+    "startFrame": 467,
     "endFrame": 472,
     "sceneId": "acid"
   },
   {
-    "word": "ise",
+    "word": "nahi",
     "startFrame": 472,
     "endFrame": 479,
     "sceneId": "acid"
   },
   {
-    "word": "todne",
-    "startFrame": 479,
-    "endFrame": 490,
-    "sceneId": "acid"
-  },
-  {
-    "word": "ki",
-    "startFrame": 490,
-    "endFrame": 495,
-    "sceneId": "acid"
-  },
-  {
-    "word": "koshish",
-    "startFrame": 495,
-    "endFrame": 511,
-    "sceneId": "acid"
-  },
-  {
-    "word": "karta",
-    "startFrame": 511,
-    "endFrame": 523,
-    "sceneId": "acid"
-  },
-  {
-    "word": "hai,",
-    "startFrame": 523,
-    "endFrame": 532,
-    "sceneId": "acid"
-  },
-  {
-    "word": "par",
-    "startFrame": 532,
-    "endFrame": 539,
-    "sceneId": "acid"
-  },
-  {
-    "word": "rabad",
-    "startFrame": 539,
-    "endFrame": 550,
-    "sceneId": "acid"
-  },
-  {
-    "word": "jaisi",
-    "startFrame": 550,
-    "endFrame": 562,
-    "sceneId": "acid"
-  },
-  {
-    "word": "ye",
-    "startFrame": 562,
-    "endFrame": 567,
-    "sceneId": "acid"
-  },
-  {
-    "word": "gum",
-    "startFrame": 567,
-    "endFrame": 574,
-    "sceneId": "acid"
-  },
-  {
-    "word": "hazam",
-    "startFrame": 574,
-    "endFrame": 585,
-    "sceneId": "acid"
-  },
-  {
-    "word": "hi",
-    "startFrame": 585,
-    "endFrame": 590,
-    "sceneId": "acid"
-  },
-  {
-    "word": "nahi",
-    "startFrame": 590,
-    "endFrame": 600,
-    "sceneId": "acid"
-  },
-  {
     "word": "hoti!",
-    "startFrame": 600,
-    "endFrame": 611,
+    "startFrame": 479,
+    "endFrame": 488,
     "sceneId": "acid"
   },
   {
     "word": "To",
-    "startFrame": 617,
-    "endFrame": 623,
+    "startFrame": 494,
+    "endFrame": 499,
     "sceneId": "myth"
   },
   {
     "word": "kya",
-    "startFrame": 623,
-    "endFrame": 631,
+    "startFrame": 499,
+    "endFrame": 505,
     "sceneId": "myth"
   },
   {
     "word": "ye",
-    "startFrame": 631,
-    "endFrame": 636,
+    "startFrame": 505,
+    "endFrame": 509,
     "sceneId": "myth"
   },
   {
     "word": "sach",
-    "startFrame": 636,
-    "endFrame": 647,
+    "startFrame": 509,
+    "endFrame": 517,
     "sceneId": "myth"
   },
   {
     "word": "mein",
-    "startFrame": 647,
-    "endFrame": 657,
+    "startFrame": 517,
+    "endFrame": 525,
     "sceneId": "myth"
   },
   {
     "word": "7",
-    "startFrame": 657,
-    "endFrame": 663,
+    "startFrame": 525,
+    "endFrame": 530,
     "sceneId": "myth"
   },
   {
     "word": "SAAL",
-    "startFrame": 663,
-    "endFrame": 673,
+    "startFrame": 530,
+    "endFrame": 538,
     "sceneId": "myth"
   },
   {
     "word": "tak",
-    "startFrame": 673,
-    "endFrame": 680,
+    "startFrame": 538,
+    "endFrame": 544,
     "sceneId": "myth"
   },
   {
     "word": "pet",
-    "startFrame": 680,
-    "endFrame": 688,
+    "startFrame": 544,
+    "endFrame": 550,
     "sceneId": "myth"
   },
   {
     "word": "mein",
-    "startFrame": 688,
-    "endFrame": 698,
+    "startFrame": 550,
+    "endFrame": 558,
     "sceneId": "myth"
   },
   {
     "word": "chipki",
-    "startFrame": 698,
-    "endFrame": 713,
+    "startFrame": 558,
+    "endFrame": 570,
     "sceneId": "myth"
   },
   {
     "word": "rahegi?",
-    "startFrame": 713,
-    "endFrame": 731,
+    "startFrame": 570,
+    "endFrame": 584,
     "sceneId": "myth"
   },
   {
     "word": "Bilkul",
-    "startFrame": 737,
-    "endFrame": 753,
+    "startFrame": 590,
+    "endFrame": 603,
     "sceneId": "reveal"
   },
   {
     "word": "nahi",
-    "startFrame": 753,
-    "endFrame": 764,
+    "startFrame": 603,
+    "endFrame": 612,
     "sceneId": "reveal"
   },
   {
     "word": "dost!",
-    "startFrame": 764,
-    "endFrame": 778,
+    "startFrame": 612,
+    "endFrame": 622,
     "sceneId": "reveal"
   },
   {
     "word": "Tumhara",
-    "startFrame": 778,
-    "endFrame": 797,
+    "startFrame": 622,
+    "endFrame": 638,
     "sceneId": "reveal"
   },
   {
     "word": "pet",
-    "startFrame": 797,
-    "endFrame": 805,
+    "startFrame": 638,
+    "endFrame": 644,
     "sceneId": "reveal"
   },
   {
     "word": "ise",
-    "startFrame": 805,
-    "endFrame": 813,
+    "startFrame": 644,
+    "endFrame": 651,
     "sceneId": "reveal"
   },
   {
     "word": "dhakel",
-    "startFrame": 813,
-    "endFrame": 830,
+    "startFrame": 651,
+    "endFrame": 664,
     "sceneId": "reveal"
   },
   {
     "word": "kar",
-    "startFrame": 830,
-    "endFrame": 838,
+    "startFrame": 664,
+    "endFrame": 670,
     "sceneId": "reveal"
   },
   {
     "word": "2-3",
-    "startFrame": 838,
-    "endFrame": 846,
+    "startFrame": 670,
+    "endFrame": 677,
     "sceneId": "reveal"
   },
   {
     "word": "DIN",
-    "startFrame": 846,
-    "endFrame": 854,
+    "startFrame": 677,
+    "endFrame": 683,
     "sceneId": "reveal"
   },
   {
     "word": "mein",
-    "startFrame": 854,
-    "endFrame": 865,
+    "startFrame": 683,
+    "endFrame": 692,
     "sceneId": "reveal"
   },
   {
     "word": "baahar",
-    "startFrame": 865,
-    "endFrame": 882,
+    "startFrame": 692,
+    "endFrame": 705,
     "sceneId": "reveal"
   },
   {
     "word": "nikaal",
-    "startFrame": 882,
-    "endFrame": 898,
+    "startFrame": 705,
+    "endFrame": 718,
     "sceneId": "reveal"
   },
   {
     "word": "deta",
-    "startFrame": 898,
-    "endFrame": 909,
+    "startFrame": 718,
+    "endFrame": 726,
     "sceneId": "reveal"
   },
   {
     "word": "hai!",
-    "startFrame": 909,
-    "endFrame": 920,
+    "startFrame": 726,
+    "endFrame": 735,
     "sceneId": "reveal"
   },
   {
     "word": "Par",
-    "startFrame": 926,
-    "endFrame": 934,
+    "startFrame": 741,
+    "endFrame": 747,
     "sceneId": "loop"
   },
   {
     "word": "zyaada",
-    "startFrame": 934,
-    "endFrame": 949,
+    "startFrame": 747,
+    "endFrame": 759,
     "sceneId": "loop"
   },
   {
     "word": "mat",
-    "startFrame": 949,
-    "endFrame": 957,
+    "startFrame": 759,
+    "endFrame": 765,
     "sceneId": "loop"
   },
   {
     "word": "nigalna,",
-    "startFrame": 957,
-    "endFrame": 977,
+    "startFrame": 765,
+    "endFrame": 781,
     "sceneId": "loop"
   },
   {
     "word": "warna",
-    "startFrame": 977,
-    "endFrame": 990,
+    "startFrame": 781,
+    "endFrame": 792,
     "sceneId": "loop"
   },
   {
     "word": "phir",
-    "startFrame": 990,
-    "endFrame": 1000,
+    "startFrame": 792,
+    "endFrame": 800,
     "sceneId": "loop"
   },
   {
     "word": "sochte",
-    "startFrame": 1000,
-    "endFrame": 1015,
+    "startFrame": 800,
+    "endFrame": 812,
     "sceneId": "loop"
   },
   {
     "word": "reh",
-    "startFrame": 1015,
-    "endFrame": 1023,
+    "startFrame": 812,
+    "endFrame": 818,
     "sceneId": "loop"
   },
   {
     "word": "jaaoge...",
-    "startFrame": 1023,
-    "endFrame": 1046,
+    "startFrame": 818,
+    "endFrame": 836,
     "sceneId": "loop"
   }
 ]

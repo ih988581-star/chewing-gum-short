@@ -1,20 +1,20 @@
 import React from 'react';
+import { FPS } from '../data/script';
 import { GumBlob } from './GumBlob';
 
 interface ThroatTunnelProps {
   frame: number;
-  localProgress: number; // 0..1
+  localProgress: number;
 }
 
 export const ThroatTunnel: React.FC<ThroatTunnelProps> = ({ frame, localProgress }) => {
-  const t = frame / 30;
-  const ringCount = 26;
+  const t = frame / FPS;
+  const ringCount = 16;
 
   return (
     <group>
-      {/* Fast-moving pulsating esophagus rings rushing past camera */}
       {Array.from({ length: ringCount }, (_, i) => {
-        const rawZ = ((i * 1.4 + t * 14.5) % (ringCount * 1.4)) - 22;
+        const rawZ = ((i * 2.1 + t * 14.5) % (ringCount * 2.1)) - 22;
         const waveX = Math.sin(rawZ * 0.26 + t * 5.0) * 0.85;
         const waveY = Math.cos(rawZ * 0.22 + t * 4.2) * 0.65;
         const pulse = 1 + Math.sin(t * 9.5 + i * 0.7) * 0.12;
@@ -27,26 +27,19 @@ export const ThroatTunnel: React.FC<ThroatTunnelProps> = ({ frame, localProgress
             rotation={[0, 0, t * 0.9 + i * 0.25]}
           >
             <mesh scale={[pulse, pulse, 1]}>
-              <torusGeometry args={[2.55, 0.42, 14, 32]} />
+              <torusGeometry args={[2.55, 0.42, 8, 18]} />
               <meshStandardMaterial
                 color={isBright ? '#ff5983' : '#d62f62'}
                 emissive={isBright ? '#ff1f5a' : '#8a0f3b'}
-                emissiveIntensity={isBright ? 0.35 : 0.18}
-                roughness={0.32}
-                metalness={0.05}
+                emissiveIntensity={isBright ? 0.38 : 0.2}
+                roughness={0.35}
               />
-            </mesh>
-            {/* Glowing mucus highlight arc */}
-            <mesh position={[0, 0, 0.24]} scale={[pulse * 0.93, pulse * 0.93, 1]}>
-              <torusGeometry args={[2.42, 0.08, 8, 28]} />
-              <meshBasicMaterial color="#ffb3c9" transparent opacity={0.45} />
             </mesh>
           </group>
         );
       })}
 
-      {/* Floating speed bubbles zooming past the camera */}
-      {Array.from({ length: 22 }, (_, i) => {
+      {Array.from({ length: 12 }, (_, i) => {
         const angle = i * 2.39996 + t * 1.5;
         const radius = 1.05 + (i % 4) * 0.32;
         const z = ((i * 1.9 + t * 19.0) % 24) - 18;
@@ -55,19 +48,12 @@ export const ThroatTunnel: React.FC<ThroatTunnelProps> = ({ frame, localProgress
             key={`b-${i}`}
             position={[Math.cos(angle) * radius, Math.sin(angle) * radius, z]}
           >
-            <sphereGeometry args={[0.12 + (i % 3) * 0.05, 12, 12]} />
-            <meshStandardMaterial
-              color="#ffe6f0"
-              emissive="#ff85b3"
-              emissiveIntensity={0.6}
-              transparent
-              opacity={0.78}
-            />
+            <sphereGeometry args={[0.12 + (i % 3) * 0.05, 8, 8]} />
+            <meshBasicMaterial color="#ffb3d1" />
           </mesh>
         );
       })}
 
-      {/* Pink chewing gum tumbling rapidly down the throat */}
       <GumBlob
         frame={frame}
         position={[

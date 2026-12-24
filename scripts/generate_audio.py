@@ -21,7 +21,7 @@ CAPTIONS_PATH = ROOT / "src" / "data" / "captions.json"
 AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 CAPTIONS_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-FPS = 30
+FPS = 24
 SAMPLE_RATE = 44100
 TOTAL_SECONDS = 35.0
 VOICE = "hi-IN-MadhurNeural"
@@ -30,63 +30,63 @@ SCENES = [
     {
         "id": "hook",
         "startFrame": 0,
-        "endFrame": 72,
+        "endFrame": 58,
         "hindi": "अरे भाई! गम निगल ली तो क्या होगा?",
         "words": ["Arre", "bhai!", "Gum", "nigal", "li", "to", "kya", "hoga?"],
         "rate": "+18%",
     },
     {
         "id": "mouth",
-        "startFrame": 72,
-        "endFrame": 174,
+        "startFrame": 58,
+        "endFrame": 139,
         "hindi": "रुक जाओ, अभी सीधा अंदर चलते हैं!",
         "words": ["Ruk", "jao,", "abhi", "seedha", "andar", "chalte", "hain!"],
         "rate": "+12%",
     },
     {
         "id": "throat",
-        "startFrame": 174,
-        "endFrame": 294,
+        "startFrame": 139,
+        "endFrame": 235,
         "hindi": "ये गम गले की फिसलन भरी नली से नीचे गिरती है,",
         "words": ["Ye", "gum", "gale", "ki", "phislan", "bhari", "nali", "se", "neeche", "girti", "hai,"],
         "rate": "+16%",
     },
     {
         "id": "stomach",
-        "startFrame": 294,
-        "endFrame": 444,
+        "startFrame": 235,
+        "endFrame": 355,
         "hindi": "और सीधी तुम्हारे पेट में छपाक से कूद जाती है!",
         "words": ["aur", "seedhi", "tumhare", "pet", "mein", "chhapaak", "se", "kood", "jaati", "hai!"],
         "rate": "+12%",
     },
     {
         "id": "acid",
-        "startFrame": 444,
-        "endFrame": 615,
+        "startFrame": 355,
+        "endFrame": 492,
         "hindi": "पेट का तेज़ाब इसे तोड़ने की कोशिश करता है, पर रबड़ जैसी ये गम हज़म ही नहीं होती!",
         "words": ["Pet", "ka", "tezaab", "ise", "todne", "ki", "koshish", "karta", "hai,", "par", "rabad", "jaisi", "ye", "gum", "hazam", "hi", "nahi", "hoti!"],
         "rate": "+20%",
     },
     {
         "id": "myth",
-        "startFrame": 615,
-        "endFrame": 735,
+        "startFrame": 492,
+        "endFrame": 588,
         "hindi": "तो क्या ये सच में सात साल तक पेट में चिपकी रहेगी?",
         "words": ["To", "kya", "ye", "sach", "mein", "7", "SAAL", "tak", "pet", "mein", "chipki", "rahegi?"],
         "rate": "+14%",
     },
     {
         "id": "reveal",
-        "startFrame": 735,
-        "endFrame": 924,
+        "startFrame": 588,
+        "endFrame": 739,
         "hindi": "बिल्कुल नहीं दोस्त! तुम्हारा पेट इसे धकेल कर दो तीन दिन में बाहर निकाल देता है!",
         "words": ["Bilkul", "nahi", "dost!", "Tumhara", "pet", "ise", "dhakel", "kar", "2-3", "DIN", "mein", "baahar", "nikaal", "deta", "hai!"],
         "rate": "+16%",
     },
     {
         "id": "loop",
-        "startFrame": 924,
-        "endFrame": 1050,
+        "startFrame": 739,
+        "endFrame": 840,
         "hindi": "पर ज़्यादा मत निगलना, वरना फिर सोचते रह जाओगे...",
         "words": ["Par", "zyaada", "mat", "nigalna,", "warna", "phir", "sochte", "reh", "jaaoge..."],
         "rate": "+12%",

@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
-    "render": "remotion render src/index.ts ChewingGumShort out/chewing-gum-short.mp4 --gl=angle --concurrency=2",
+    "render": "remotion render src/index.ts ChewingGumShort out/chewing-gum-short.mp4 --gl=angle --concurrency=100% --jpeg-quality=75 --x264-preset=ultrafast",
     "typecheck": "tsc --noEmit",
     "generate:audio": "python3 scripts/generate_audio.py"
   },
