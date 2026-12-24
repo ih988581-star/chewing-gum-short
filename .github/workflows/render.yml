@@ -1,0 +1,81 @@
+name: Render 3D Short Video
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  render:
+    name: Render 1080x1920 3D Short (Remotion + Three.js)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Chromium, WebGL, and font dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libnss3 \
+            libatk1.0-0 \
+            libatk-bridge2.0-0 \
+            libcups2 \
+            libdrm2 \
+            libxkbcommon0 \
+            libxcomposite1 \
+            libxdamage1 \
+            libxfixes3 \
+            libxrandr2 \
+            libgbm1 \
+            libasound2t64 || sudo apt-get install -y libasound2
+          sudo apt-get install -y --no-install-recommends \
+            libgl1 \
+            libegl1 \
+            libgles2 \
+            mesa-utils \
+            fonts-liberation \
+            fonts-noto-color-emoji \
+            ffmpeg
+
+      - name: Install free Hindi TTS (edge-tts)
+        run: pip install --upgrade pip edge-tts
+
+      - name: Generate Hindi voiceover, word captions, funny BGM & SFX
+        run: python3 scripts/generate_audio.py
+
+      - name: Install Node dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Pre-install Remotion headless Chromium
+        run: npx remotion browser ensure
+
+      - name: Render 35s 9:16 3D Video (1080x1920)
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts ChewingGumShort out/chewing-gum-short.mp4 \
+            --gl=angle \
+            --concurrency=2 \
+            --jpeg-quality=85 \
+            --log=info
+
+      - name: Upload rendered MP4 video
+        uses: actions/upload-artifact@v4
+        with:
+          name: chewing-gum-short-mp4
+          path: out/chewing-gum-short.mp4
+          retention-days: 30
+          if-no-files-found: error

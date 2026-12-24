@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+.remotion/
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+public/audio/voiceover_*.mp3
